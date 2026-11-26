@@ -1,16 +1,18 @@
-## Hi there 👋
+# Olá! 👋
 
-<!--
-**silverfade/silverfade** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Análise e Desenvolvimento de Sistemas, em busca do primeiro estágio em tecnologia.
 
-Here are some ideas to get you started:
+Crio ferramentas para problemas reais do meu dia a dia usando agentes de IA (Codex e Claude Code). A IA escreve o código; eu defino o problema e as regras, testo, encontro falhas e valido os resultados até funcionarem de verdade.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos
+
+| Projeto | O que faz | Tecnologias |
+| --- | --- | --- |
+| [**HoraCerta**](https://github.com/silverfade/controle-horas-extras) | Registra horas extras de quem trabalha em escala e prevê o pagamento do mês. Motor de cálculo com 44 testes automatizados. | TypeScript, Vitest |
+| [**Minha Escala**](https://github.com/silverfade/minha_escala) | App Android offline que mostra as folgas futuras de uma escala. Uso no dia a dia. | JavaScript, Android |
+| **Monitor de Ofertas** | Acompanha grupos de promoções no Telegram e avisa quando aparece um produto cadastrado, com preço, cupom e menor preço em 7 dias. Uso no dia a dia. | Python, API do Telegram |
+| **Entre Pergaminhos** | Leitor local que traduz capítulos de light novels para português com a API do Gemini, mantendo um glossário por obra. | Node.js, API do Gemini |
+
+## Estudando agora
+
+Modelagem de banco de dados, na faculdade. Próximo passo: fundamentos de AWS.
